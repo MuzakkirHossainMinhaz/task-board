@@ -2,6 +2,10 @@
 
 A minimal task-board project built to practice Go backend programming and connect a REST API to a React frontend. The backend is written in Go with Gin and MongoDB; the UI is built with React, TypeScript, and Vite.
 
+## Preview
+
+![Task Board application screenshot](./docs/images/task-board-preview.png)
+
 ## Project layout
 
 - [`task-board-api/`](./task-board-api/) — Go/Gin API, MongoDB persistence, and API tests.
